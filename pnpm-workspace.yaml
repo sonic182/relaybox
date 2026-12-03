@@ -5,8 +5,10 @@ allowBuilds:
   esbuild: false
   prisma: false
   protobufjs: false
-patchedDependencies:
-  baileys@7.0.0-rc14: patches/baileys@7.0.0-rc14.patch
+minimumReleaseAgeExclude:
+  - baileys@7.0.1
 overrides:
   sharp: ^0.35.5
   source-map-js: ^1.2.2
+patchedDependencies:
+  baileys@7.0.1: patches/baileys@7.0.1.patch

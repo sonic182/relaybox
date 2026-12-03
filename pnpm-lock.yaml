@@ -9,7 +9,7 @@ overrides:
   source-map-js: ^1.2.2
 
 patchedDependencies:
-  baileys@7.0.0-rc14: 1291d46187e388a09bb850951dd00e12fd102448d15300e5cde9891deae87c95
+  baileys@7.0.1: 1802f98585aa38f407da0c9a7b23d8c8461c8eb3c30cebe02dfc0a64fad24537
 
 importers:
 
@@ -34,8 +34,8 @@ importers:
         specifier: 3.0.1
         version: 3.0.1(ajv@8.20.0)
       baileys:
-        specifier: ^7.0.0-rc14
-        version: 7.0.0-rc14(patch_hash=1291d46187e388a09bb850951dd00e12fd102448d15300e5cde9891deae87c95)(sharp@0.35.5(@types/node@26.4.0))(supports-color@10.2.2)
+        specifier: ^7.0.1
+        version: 7.0.1(patch_hash=1802f98585aa38f407da0c9a7b23d8c8461c8eb3c30cebe02dfc0a64fad24537)(sharp@0.35.5(@types/node@26.4.0))(supports-color@10.2.2)
       cookie-parser:
         specifier: ^1.4.7
         version: 1.4.7
@@ -1367,8 +1367,8 @@ packages:
     resolution: {integrity: sha512-kNOjDqAh7px0XWNI+4QbzoiR/nTkHAWNud2uvnJquD1/x5a7EQZMJT0AczqK0Qn67oY/TTQ1LbUKajZpp3I9tQ==}
     engines: {node: '>=8.0.0'}
 
-  baileys@7.0.0-rc14:
-    resolution: {integrity: sha512-pewtrljhWx5JTUBvvkXZz1fL3JPiwzjBsnhx/DWf2LWBx1cZNH7J/sF22xDehba5mySWUQU4a1Pwt7lWARUxaA==}
+  baileys@7.0.1:
+    resolution: {integrity: sha512-gLuOD/PTpU/TIVyorPpBsnRmdZA4CpMOhHzbxCwB1QXTjwFuTmSiRagS9TQQub2rDW695hdKtUrx7jhiTGgzKw==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       audio-decode: ^2.1.3
@@ -4372,7 +4372,7 @@ snapshots:
 
   atomic-sleep@1.0.0: {}
 
-  baileys@7.0.0-rc14(patch_hash=1291d46187e388a09bb850951dd00e12fd102448d15300e5cde9891deae87c95)(sharp@0.35.5(@types/node@26.4.0))(supports-color@10.2.2):
+  baileys@7.0.1(patch_hash=1802f98585aa38f407da0c9a7b23d8c8461c8eb3c30cebe02dfc0a64fad24537)(sharp@0.35.5(@types/node@26.4.0))(supports-color@10.2.2):
     dependencies:
       '@cacheable/node-cache': 1.7.6
       '@hapi/boom': 9.1.4

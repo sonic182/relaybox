@@ -9,7 +9,7 @@ webhooks. It uses Baileys for WhatsApp connections and PostgreSQL for applicatio
 > WhatsApp's terms of service and get a number banned; use it at your own risk. It is not
 > affiliated with or endorsed by WhatsApp, Meta, or the [Evolution API](https://github.com/EvolutionAPI/evolution-api)
 > project, whose API shapes it reproduces. It currently depends on a patched Baileys release
-> candidate (`patches/baileys@7.0.0-rc14.patch`).
+> (`patches/baileys@7.0.1.patch`).
 
 ## Requirements
 
