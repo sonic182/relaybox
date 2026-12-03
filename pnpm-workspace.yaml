@@ -5,6 +5,7 @@ allowBuilds:
   esbuild: false
   prisma: false
   protobufjs: false
+# Remove once baileys@7.0.1 is older than the minimumReleaseAge default.
 minimumReleaseAgeExclude:
   - baileys@7.0.1
 overrides:
