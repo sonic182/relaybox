@@ -989,7 +989,7 @@ export function createInstanceService(options: InstanceServiceOptions): Instance
         const { downloadMediaMessage, proto } = await import('baileys');
         // fromObject restores base64-encoded protobuf byte fields (notably mediaKey).
         const raw = proto.WebMessageInfo.fromObject({ key: message.key, message: message.message }) as WAMessage;
-        // Our pnpm Baileys patch forwards this signal to fetch, including body reads.
+        // Baileys forwards this signal to fetch, so it also bounds body reads.
         const stream = await downloadMediaMessage(raw, 'stream', { options: { signal: AbortSignal.timeout(30000) } }, {
           logger: BAILEYS_LOGGER, reuploadRequest: sock.updateMediaMessage,
         });

@@ -34,7 +34,7 @@
     "@zenstackhq/orm": "^3.9.2",
     "@zenstackhq/schema": "^3.9.2",
     "ajv-formats": "3.0.1",
-    "baileys": "^7.0.1",
+    "baileys": "^7.0.2",
     "cookie-parser": "^1.4.7",
     "express": "^5.2.1",
     "express-rate-limit": "^8.7.1",
