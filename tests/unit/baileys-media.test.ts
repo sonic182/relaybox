@@ -37,6 +37,10 @@ describe('Baileys media download cancellation', () => {
       await expect(Promise.race([download, deadline])).rejects.toSatisfy(
         (error: Error) => error.name === 'TimeoutError' || error.name === 'AbortError',
       );
+      expect(fetchSpy).toHaveBeenCalledWith(
+        'https://mmg.whatsapp.net/media',
+        expect.objectContaining({ signal: expect.any(AbortSignal) }),
+      );
     } finally {
       fetchSpy.mockRestore();
       clearTimeout(watchdog);
