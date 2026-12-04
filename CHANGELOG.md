@@ -12,7 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Connected instances no longer show as online to contacts by default, and the phone keeps receiving notifications. Existing instances switch on their next connect; set `alwaysOnline` to `true` to restore the previous behavior.
 - `POST /settings/set` accepts either setting alone and keeps the stored value of the other; at least one is required.
-- Baileys updated from 7.0.0-rc14 to 7.0.1. Contacts' status updates are now acknowledged, so they no longer stall the offline backlog and the live messages queued behind them, and webhooks subscribed to `STATUS_UPDATE` now receive them. Stickers, voice notes and images whose `url` points at `a.whatsapp.net` now download through their `directPath`.
+- Baileys updated from 7.0.0-rc14 to 7.0.2. Contacts' status updates are now acknowledged, so they no longer stall the offline backlog and the live messages queued behind them, and webhooks subscribed to `STATUS_UPDATE` now receive them. Stickers, voice notes and images whose `url` points at `a.whatsapp.net` now download through their `directPath`.
+
+### Security
+- Baileys 7.0.2 and libsignal 6.0.1: Signal session keys are no longer written to the container logs when sessions open or close; media downloads only go to WhatsApp media hosts and fail when the file's MAC does not match; the server's Noise certificate must be issued for the key of the current handshake; received messages no longer enter the retry cache, so a forged retry receipt cannot get them re-sent from this account; a stanza that makes a listener throw is logged instead of stopping the connection.
 
 ## [0.2.1] 2026-10-11
 
