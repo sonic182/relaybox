@@ -7,10 +7,10 @@ allowBuilds:
   protobufjs: false
 # Remove once these are older than the minimumReleaseAge default.
 minimumReleaseAgeExclude:
-  - baileys@7.0.2 || 7.1.0
-  - libsignal@6.0.1 || 7.0.0
+  - baileys@7.1.1
+  - libsignal@7.0.0
   - '@whiskeysockets/baileys-core@0.6.0'
-  - protococktail@1.1029496320.1
+  - protococktail@2.1029496320.0
 overrides:
   sharp: ^0.35.5
   source-map-js: ^1.2.2

@@ -31,8 +31,8 @@ importers:
         specifier: 3.0.1
         version: 3.0.1(ajv@8.20.0)
       baileys:
-        specifier: ^7.1.0
-        version: 7.1.0(sharp@0.35.5(@types/node@26.4.0))(supports-color@10.2.2)
+        specifier: ^7.1.1
+        version: 7.1.1(sharp@0.35.5(@types/node@26.4.0))(supports-color@10.2.2)
       cookie-parser:
         specifier: ^1.4.7
         version: 1.4.7
@@ -1368,8 +1368,8 @@ packages:
     resolution: {integrity: sha512-kNOjDqAh7px0XWNI+4QbzoiR/nTkHAWNud2uvnJquD1/x5a7EQZMJT0AczqK0Qn67oY/TTQ1LbUKajZpp3I9tQ==}
     engines: {node: '>=8.0.0'}
 
-  baileys@7.1.0:
-    resolution: {integrity: sha512-vufBUn1NL7jguzinFGfvpApduwDIrgSp1mynTFiQx1BKqEzqaAbz+tJZCqsVpOCwdFLL9kMvmAytFT6oEIvraQ==}
+  baileys@7.1.1:
+    resolution: {integrity: sha512-oN/OY4A/n9Yd2LiGuOxZuI38pR8IRKmLTUY30vYclRZI/13Pf1PU6oerz/6wO7tg3ddNvEaYkFNgbF130/RKIQ==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       audio-decode: ^2.1.3
@@ -1385,6 +1385,8 @@ packages:
       jimp:
         optional: true
       link-preview-js:
+        optional: true
+      sharp:
         optional: true
 
   balanced-match@4.0.4:
@@ -1773,9 +1775,6 @@ packages:
   etag@1.8.1:
     resolution: {integrity: sha512-aIL5Fx7mawVa300al2BnEE4iNvo1qETxLrPI/o05L7z6go7fCw1J6EQmbK4FmJ2AS7kgVF/KEZWufBfdClMcPg==}
     engines: {node: '>= 0.6'}
-
-  eventemitter3@5.0.4:
-    resolution: {integrity: sha512-mlsTRyGaPBjPedk6Bvw+aqbsXDtoAyAzm5MO7JgU+yVRyMQ5O8bD4Kcci7BS85f93veegeCPkL8R4GLClnjLFw==}
 
   eventsource-parser@3.1.1:
     resolution: {integrity: sha512-EKN1vKAMcZ8MlYMpaNuxN6R9yakzH6uajHcHVTqWJzvu5pWw9DyhbP35HH8MVBQ+dZjAfDxk+A8NiR9KWaXiyQ==}
@@ -2550,14 +2549,6 @@ packages:
     resolution: {integrity: sha512-LaNjtRWUBY++zB5nE/NwcaoMylSPk+S+ZHNB1TzdbMJMny6dynpAGt7X/tl/QYq3TIeE6nxHppbo2LGymrG5Pw==}
     engines: {node: '>=10'}
 
-  p-queue@9.3.3:
-    resolution: {integrity: sha512-NXAOdnEe5FsZJfT4oK84lE1Y5cFFdWlRuOo5tww8DyNMxyRXwn39fIkUtNLKppcPC+UYU/bXujNCUGDv01y7CA==}
-    engines: {node: '>=20'}
-
-  p-timeout@7.0.1:
-    resolution: {integrity: sha512-AxTM2wDGORHGEkPCt8yqxOTMgpfbEHqF51f/5fJCmwFC3C/zNcGT63SymH2ttOAaiIws2zVg4+izQCjrakcwHg==}
-    engines: {node: '>=20'}
-
   p-try@2.2.0:
     resolution: {integrity: sha512-R4nPAVTAU0B9D35/Gk3uJf/7XYbQcyohSKdvAxIRSNghFl4e71hVoGnBNQz9cWaXxO2I10KTC+3jMdvvoKw6dQ==}
     engines: {node: '>=6'}
@@ -2727,8 +2718,8 @@ packages:
     resolution: {integrity: sha512-dYDWdjSl5RNb7SgPxGQcRU+GtvP7s2fpkrY0r432PcOIaZ0/rBcxEZnQN67iJhFuQiVw754JDoPruPCNdGsbjg==}
     engines: {node: '>=12.0.0'}
 
-  protococktail@1.1029496320.1:
-    resolution: {integrity: sha512-qUEGvAVJ8YGNhfCiZGgYqHLg5va6vC6Bs77RIg2dWZOAC/V+PN36SA8O3T2JGYJZ8ZwACyJk7MvJPUjfIdR+5Q==}
+  protococktail@2.1029496320.0:
+    resolution: {integrity: sha512-TUnPhA/EFr9yPUSINa66HliuzH9KinfZ1ZKiQz+gv1K5rj4TRSySzswuTC0BuZLPETgwAWMhUGM9ZuLedtwJ0Q==}
     engines: {node: '>=20.0.0'}
 
   proxy-addr@2.0.8:
@@ -3512,7 +3503,8 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@img/colour@1.1.0': {}
+  '@img/colour@1.1.0':
+    optional: true
 
   '@img/sharp-darwin-arm64@0.35.5':
     optionalDependencies:
@@ -4377,7 +4369,7 @@ snapshots:
 
   atomic-sleep@1.0.0: {}
 
-  baileys@7.1.0(sharp@0.35.5(@types/node@26.4.0))(supports-color@10.2.2):
+  baileys@7.1.1(sharp@0.35.5(@types/node@26.4.0))(supports-color@10.2.2):
     dependencies:
       '@cacheable/node-cache': 1.7.6
       '@hapi/boom': 9.1.4
@@ -4387,12 +4379,11 @@ snapshots:
       long: 5.3.2
       lru-cache: 11.5.2
       music-metadata: 11.16.1(supports-color@10.2.2)
-      p-queue: 9.3.3
       pino: 9.14.0
-      protobufjs: 7.6.6
-      protococktail: 1.1029496320.1
-      sharp: 0.35.5(@types/node@26.4.0)
+      protococktail: 2.1029496320.0
       ws: 8.23.0
+    optionalDependencies:
+      sharp: 0.35.5(@types/node@26.4.0)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -4803,8 +4794,6 @@ snapshots:
   esutils@2.0.3: {}
 
   etag@1.8.1: {}
-
-  eventemitter3@5.0.4: {}
 
   eventsource-parser@3.1.1: {}
 
@@ -5529,13 +5518,6 @@ snapshots:
     dependencies:
       p-limit: 3.1.0
 
-  p-queue@9.3.3:
-    dependencies:
-      eventemitter3: 5.0.4
-      p-timeout: 7.0.1
-
-  p-timeout@7.0.1: {}
-
   p-try@2.2.0: {}
 
   package-manager-detector@1.8.0: {}
@@ -5719,7 +5701,7 @@ snapshots:
       '@types/node': 26.4.0
       long: 5.3.2
 
-  protococktail@1.1029496320.1:
+  protococktail@2.1029496320.0:
     dependencies:
       long: 5.3.2
       protobufjs: 7.6.6
@@ -5905,6 +5887,7 @@ snapshots:
       '@img/sharp-win32-ia32': 0.35.5
       '@img/sharp-win32-x64': 0.35.5
       '@types/node': 26.4.0
+    optional: true
 
   shebang-command@2.0.0:
     dependencies:
