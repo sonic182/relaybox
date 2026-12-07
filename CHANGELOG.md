@@ -15,7 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Baileys updated from 7.0.0-rc14 to 7.1.1. Contacts' status updates are now acknowledged, so they no longer stall the offline backlog and the live messages queued behind them, and webhooks subscribed to `STATUS_UPDATE` now receive them. Stickers, voice notes and images whose `url` points at `a.whatsapp.net` now download through their `directPath`.
 
 ### Security
-- Baileys 7.0.2 and libsignal 6.0.1: Signal session keys are no longer written to the container logs when sessions open or close; media downloads only go to WhatsApp media hosts and fail when the file's MAC does not match; the server's Noise certificate must be issued for the key of the current handshake; received messages no longer enter the retry cache, so a forged retry receipt cannot get them re-sent from this account; a stanza that makes a listener throw is logged instead of stopping the connection.
+- Baileys 7.1.1 and libsignal 7.0.0 (fixes from Baileys 7.0.2 and libsignal 6.0.1): Signal session keys are no longer written to the container logs when sessions open or close; media downloads only go to WhatsApp media hosts and fail when the file's MAC does not match; the server's Noise certificate must be issued for the key of the current handshake; received messages no longer enter the retry cache, so a forged retry receipt cannot get them re-sent from this account; a stanza that makes a listener throw is logged instead of stopping the connection.
 
 ## [0.2.1] 2026-10-11
 
